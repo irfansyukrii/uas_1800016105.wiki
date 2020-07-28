@@ -1,18 +1,17 @@
-Pada pertemuan terakhir ini kita akan membua sebuah Aplikasi dengan AngularJs dan Codeigniter yang didalamnya terdapan login Form
-buat projek angular terlebih dahulu pada local disk C dengan peritnah
 
-1. buat projek angular terlebih dahulu pada local disk C dengan peritnah
+
+1. Kita buat projek angular dengan perintah
 ng new project-uas
 
-dan hasilnya kurang lebih seperti ini 
+
 ![](https://user-images.githubusercontent.com/62322848/88647375-28980000-d0f0-11ea-99a6-e74ef8c0bb60.PNG) 
 
-2. install material design pada projek angular kita dengan perintah
+2. install material design dengan perintah
 
 ng add @angular/material
 ![](https://user-images.githubusercontent.com/62322848/88647379-29c92d00-d0f0-11ea-9208-07bb4a5a2f45.PNG) 
 
-3. buat component baru hapus, home, login, tambah dengan perintah
+3. buat component  hapus, home, login, tambah dengan perintah
 
 ng g c login // untuk halaman login
 ng g c home // untuk halaman home
